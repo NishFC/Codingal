@@ -1,0 +1,39 @@
+.topnav { 
+    overflow: auto; 
+    background-color: #ab2f1b; 
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    width: 60%; 
+    margin: 0 auto;
+} 
+.topnav a { 
+    float: center; 
+    background-color: #1f1005; 
+    color: #ab2f1b; 
+    text-align: center; 
+    padding: 4px 5px; 
+} 
+.topnav a:hover { 
+    background-color: #85210e; 
+    color: #ab2f1b;  
+} 
+.topnav a.active { 
+    background-color: #85210e; 
+    color: #ab2f1b;
+} 
+body { 
+    background-color: #44a81c;
+} 
+h3 { 
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+     color: #1f1005;
+} 
+button { 
+    background-color: red; 
+    color: white; 
+    padding: 10px 20px; 
+    float: center;
+} 
+img { 
+    width: 100px; 
+    height: 100px;
+}
